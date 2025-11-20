@@ -1,0 +1,18 @@
+<p>Dear {{ RECIPIENT_NAME }},</p>
+
+<h2>Account Verification</h2>
+<p>Thank you for registering. Please click the button below to verify your account and activate your borrowing privileges:</p>
+
+<p style="margin-top: 25px; text-align: center;">
+    <a href="{{ VERIFICATION_LINK }}" 
+       style="display: inline-block; padding: 12px 25px; background-color: #007bff; color: white; text-decoration: none; border-radius: 5px; font-weight: bold;">
+        {{ BUTTON_TEXT }}
+    </a>
+</p>
+
+<p style="margin-top: 30px; font-size: 0.9em; color: #777;">
+    If you did not request this, please ignore this email.
+</p>
+<small style="word-break: break-all; font-size: 0.75em; color: #aaa;">
+    Verification Link: {{ VERIFICATION_LINK }}
+</small>
